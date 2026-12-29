@@ -1,0 +1,12 @@
+# Bot runtime state (tag counter, day locks) - never commit
+.ratio-neutral-perps-state.json
+*-state.json
+
+# Secrets - never commit
+agent-private.json
+*.private.*
+.env
+
+# Python
+__pycache__/
+*.pyc
